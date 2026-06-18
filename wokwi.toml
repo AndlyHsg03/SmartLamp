@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/esp32dev/firmware.bin'
+elf = '.pio/build/esp32dev/firmware.elf'
+
+# Forward http://localhost:8180 di laptop kamu ke port 80 (web server) di ESP32 simulasi
+[[net.forward]]
+from = "localhost:8180"
+to = "target:80"
